@@ -1,0 +1,11 @@
+streamlit
+streamlit-authenticator
+requests
+geopy
+folium
+pillow
+opencv-python
+pydeck
+streamlit-folium
+pyyaml
+geocoder
